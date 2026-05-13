@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+outputs/trained_model.pkl
+outputs/plots/
+outputs/model_metrics.json
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
